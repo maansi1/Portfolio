@@ -59,31 +59,44 @@ export const certificates: Certificate[] = [
  image: "https://drive.google.com/file/d/1uY8gN01Lymyfe_LRLyXI9zSRmDdR6ZIV/view?usp=sharing" // add your certificate image
 },
   {
-    id: "spring-boot-certification",
-    title: "Spring Boot Professional Certification",
-    issuer: "Pivotal Software",
-    issueDate: "2024-01-10",
-    expiryDate: "2026-01-10",
-    credentialId: "SPRING-PRO-2024-ABC",
-    credentialUrl: "https://pivotal.io/certification",
-    description: "Advanced certification in Spring Boot framework covering microservices, security, and enterprise application development.",
-    skills: ["Spring Boot", "Java", "Microservices", "REST APIs", "Spring Security"],
-    category: "technical",
-    image: "/images/certificates/spring-boot.svg"
-  },
+  id: "aws-cloud-innovator",
+  title: "AWS Cloud Innovator Program",
+  issuer: "Infosys Springboard",
+  issueDate: "2024-XX-XX", // replace with actual date
+  expiryDate: "", // keep empty if no expiry
+  credentialId: "INFY-AWS-2024-XXX", // replace with your actual ID
+  credentialUrl: "https://infyspringboard.onwingspan.com/",
+  description: "A comprehensive program focused on Cloud Computing fundamentals, Cyber Security, and Generative AI. It equips learners with skills to design, develop, and secure modern cloud-based applications.",
+  skills: [
+    "Cloud Computing",
+    "AWS",
+    "Cyber Security",
+    "Generative AI",
+    "Cloud Architecture"
+  ],
+  category: "technical",
+  image: "/images/certificates/aws-cloud.svg"
+},
   {
-    id: "postgresql-certification",
-    title: "PostgreSQL Database Administrator",
-    issuer: "PostgreSQL Global Development Group",
-    issueDate: "2023-11-05",
-    expiryDate: "2026-11-05",
-    credentialId: "PGSQL-DBA-2023-123",
-    credentialUrl: "https://postgresql.org/certification",
-    description: "Certified expertise in PostgreSQL database administration, optimization, and advanced SQL queries.",
-    skills: ["PostgreSQL", "SQL", "Database Administration", "Performance Tuning"],
-    category: "technical",
-    image: "/images/certificates/postgresql.svg"
-  },
+  id: "computational-theory-automata",
+  title: "Computational Theory: Language Principle & Finite Automata",
+  issuer: "Infosys Springboard", // change if different
+  issueDate: "2025-07-25", // replace with actual date
+  expiryDate: "",
+  credentialId: "INFY-CT-2025-07-25", // replace with real ID if available
+  credentialUrl: "https://infyspringboard.onwingspan.com/",
+  description: "A comprehensive course covering computational theory, formal languages, finite automata, regular expressions, and context-free grammar. It focuses on modeling computation systems and understanding the mathematical foundations behind programming languages and machine learning models.",
+  skills: [
+    "Automata Theory",
+    "Finite State Machines",
+    "Formal Languages",
+    "Regular Expressions",
+    "Context-Free Grammar",
+    "Computational Theory"
+  ],
+  category: "technical",
+  image: "/images/certificates/automata.svg"
+},
   {
     id: "full-stack-web-development",
     title: "Full Stack Web Development",
@@ -97,16 +110,25 @@ export const certificates: Certificate[] = [
     image: "/images/certificates/fullstack-udemy.svg"
   },
   {
-    id: "agile-scrum-master",
-    title: "Certified Scrum Master (CSM)",
-    issuer: "Scrum Alliance",
-    issueDate: "2024-04-18",
-    expiryDate: "2026-04-18",
-    credentialId: "CSM-2024-789",
-    credentialUrl: "https://scrumalliance.org/certification",
-    description: "Professional certification in Agile Scrum methodology and project management practices.",
-    skills: ["Agile", "Scrum", "Project Management", "Team Leadership"],
-    category: "professional",
-    image: "/images/certificates/scrum-master.svg"
+    
+  id: "master-generative-ai",
+  title: "Master Generative AI & AI Tools (ChatGPT & More)",
+  issuer: "Infosys Springboard", // change if different
+  issueDate: "2025-07-25", // replace with actual date
+  expiryDate: "",
+  credentialId: "INFY-GENAI-2025-07-25", // replace with actual ID
+  credentialUrl: "https://infyspringboard.onwingspan.com/",
+  description: "A hands-on course focused on Generative AI and Prompt Engineering using tools like ChatGPT. It covers practical applications in content creation, idea generation, business workflows, and productivity enhancement, enabling learners to effectively leverage AI in real-world scenarios.",
+  skills: [
+    "Generative AI",
+    "Prompt Engineering",
+    "ChatGPT",
+    "AI Tools",
+    "Content Generation",
+    "AI Productivity"
+  ],
+  category: "technical",
+  image: "/images/certificates/genai.svg"
+
   }
 ];
