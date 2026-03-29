@@ -1,0 +1,118 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 228 16% 8%;
+    --foreground: 210 21% 92%;
+
+    --card: 229 20% 14%;
+    --card-foreground: 210 21% 93%;
+
+    --popover: 229 20% 12%;
+    --popover-foreground: 210 21% 93%;
+
+    --primary: 186 100% 52%;
+    --primary-foreground: 224 12% 98%;
+
+    --secondary: 270 60% 60%;
+    --secondary-foreground: 210 20% 92%;
+
+    --muted: 228 15% 16%;
+    --muted-foreground: 215 15% 55%;
+
+    --accent: 192 95% 55%;
+    --accent-foreground: 228 20% 6%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 228 15% 18%;
+    --input: 228 15% 18%;
+    --ring: 192 95% 55%;
+
+    --radius: 0.75rem;
+
+    --glass-bg: 225 16% 11%;
+    --glass-border: 220 22% 18%;
+    --glow-primary: 200 100% 70%;
+    --glow-secondary: 260 66% 68%;
+
+    --sidebar-background: 228 18% 10%;
+    --sidebar-foreground: 210 20% 92%;
+    --sidebar-primary: 192 95% 55%;
+    --sidebar-primary-foreground: 228 20% 6%;
+    --sidebar-accent: 228 15% 16%;
+    --sidebar-accent-foreground: 210 20% 92%;
+    --sidebar-border: 228 15% 18%;
+    --sidebar-ring: 192 95% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-body antialiased;
+    background-image:
+      radial-gradient(circle at 10% 10%, rgba(73, 124, 229, 0.26), transparent 28%),
+      radial-gradient(circle at 85% 20%, rgba(86, 211, 255, 0.18), transparent 30%),
+      radial-gradient(circle at 50% 80%, rgba(141, 125, 255, 0.12), transparent 32%),
+      linear-gradient(165deg, rgba(3, 7, 17, 0.98), rgba(1, 9, 16, 0.96) 50%, rgba(6, 16, 32, 0.98));
+    background-attachment: fixed;
+    background-size: cover;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  section {
+    background: rgba(8, 11, 22, 0.78) !important;
+    border: 1px solid rgba(81, 121, 235, 0.22) !important;
+    backdrop-filter: blur(20px) !important;
+    box-shadow: 0 16px 45px rgba(0, 0, 0, 0.42) !important;
+  }
+
+  .glass-section {
+    background: rgba(10, 16, 29, 0.62) !important;
+    border: 1px solid rgba(86, 130, 242, 0.30) !important;
+    backdrop-filter: blur(20px) !important;
+    box-shadow: 0 22px 80px rgba(3, 6, 20, 0.52) !important;
+    border-radius: 24px;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-[rgba(14,20,33,0.62)] border border-[rgba(110,150,240,0.35)] backdrop-blur-xl shadow-[0_18px_56px_rgba(0,0,0,0.44)] rounded-2xl;
+  }
+  .glass-card-hover {
+    @apply glass-card transition-all duration-500 hover:border-[rgba(120,170,255,0.55)] hover:shadow-[0_20px_70px_rgba(82,110,255,0.25)];
+  }
+  .glow-text {
+    @apply text-[#99c5ff] drop-shadow-[0_0_20px_rgba(140,200,255,0.7)];
+  }
+  .glow-border {
+    @apply border-[rgba(152,200,255,0.4)] shadow-[0_0_20px_rgba(110,185,255,0.45)];
+  }
+  .gradient-text {
+    @apply bg-gradient-to-r from-cyan-300 via-blue-300 to-purple-300 bg-clip-text text-transparent;
+  }
+  .floating-gradient {
+    @apply absolute rounded-full blur-[80px] opacity-30 pointer-events-none;
+  }
+}
+
+@layer utilities {
+  .shadow-glow {
+    box-shadow: 0 0 20px hsl(var(--primary) / 0.15), 0 0 60px hsl(var(--primary) / 0.05);
+  }
+  .shadow-glow-lg {
+    box-shadow: 0 0 30px hsl(var(--primary) / 0.25), 0 0 80px hsl(var(--primary) / 0.1);
+  }
+}

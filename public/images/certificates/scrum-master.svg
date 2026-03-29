@@ -1,0 +1,55 @@
+<svg width="400" height="300" viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="scrumBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#4ade80;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#22c55e;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Certificate background -->
+  <rect width="400" height="300" rx="8" fill="white" stroke="#d1fae5" stroke-width="2"/>
+
+  <!-- Header -->
+  <rect x="0" y="0" width="400" height="70" rx="8" fill="url(#scrumBg)"/>
+  <text x="200" y="35" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="22" font-weight="bold">
+    Scrum Alliance
+  </text>
+  <text x="200" y="55" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="14">
+    Certified Scrum Master
+  </text>
+
+  <!-- Certificate content -->
+  <text x="200" y="105" text-anchor="middle" fill="#1e293b" font-family="Arial, sans-serif" font-size="18" font-weight="bold">
+    CSM®
+  </text>
+
+  <text x="200" y="135" text-anchor="middle" fill="#64748b" font-family="Arial, sans-serif" font-size="12">
+    This certifies that
+  </text>
+
+  <text x="200" y="165" text-anchor="middle" fill="#0f172a" font-family="Arial, sans-serif" font-size="16" font-weight="bold">
+    Maansi Portfolio
+  </text>
+
+  <text x="200" y="195" text-anchor="middle" fill="#475569" font-family="Arial, sans-serif" font-size="12">
+    has successfully completed the requirements for
+  </text>
+
+  <text x="200" y="225" text-anchor="middle" fill="#334155" font-family="Arial, sans-serif" font-size="14" font-weight="600">
+    Certified Scrum Master®
+  </text>
+
+  <!-- Date -->
+  <text x="200" y="255" text-anchor="middle" fill="#64748b" font-family="Arial, sans-serif" font-size="11">
+    Issued: April 2024 • Expires: April 2026
+  </text>
+
+  <!-- Certificate ID -->
+  <text x="200" y="275" text-anchor="middle" fill="#94a3b8" font-family="Arial, sans-serif" font-size="9">
+    Certificate ID: CSM-2024-789
+  </text>
+
+  <!-- Scrum logo -->
+  <circle cx="350" cy="250" r="15" fill="#4ade80"/>
+  <text x="350" y="256" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="10" font-weight="bold">SM</text>
+</svg>

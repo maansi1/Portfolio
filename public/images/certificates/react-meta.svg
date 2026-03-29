@@ -1,0 +1,52 @@
+<svg width="400" height="300" viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="metaBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1877f2;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#42a5f5;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Certificate background -->
+  <rect width="400" height="300" rx="8" fill="white" stroke="#e2e8f0" stroke-width="2"/>
+
+  <!-- Header -->
+  <rect x="0" y="0" width="400" height="80" rx="8" fill="url(#metaBg)"/>
+  <text x="200" y="35" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="20" font-weight="bold">
+    Meta
+  </text>
+  <text x="200" y="60" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="16">
+    Professional Certificate
+  </text>
+
+  <!-- Certificate title -->
+  <text x="200" y="110" text-anchor="middle" fill="#1e293b" font-family="Arial, sans-serif" font-size="18" font-weight="bold">
+    React Developer
+  </text>
+
+  <!-- Awarded to -->
+  <text x="200" y="140" text-anchor="middle" fill="#64748b" font-family="Arial, sans-serif" font-size="12">
+    Awarded to
+  </text>
+  <text x="200" y="165" text-anchor="middle" fill="#0f172a" font-family="Arial, sans-serif" font-size="16" font-weight="bold">
+    Maansi Portfolio
+  </text>
+
+  <!-- Completion date -->
+  <text x="200" y="195" text-anchor="middle" fill="#475569" font-family="Arial, sans-serif" font-size="12">
+    Completed March 2024
+  </text>
+
+  <!-- Skills -->
+  <text x="200" y="225" text-anchor="middle" fill="#334155" font-family="Arial, sans-serif" font-size="11" font-weight="600">
+    React • JavaScript • Frontend Development
+  </text>
+
+  <!-- Certificate ID -->
+  <text x="200" y="250" text-anchor="middle" fill="#94a3b8" font-family="Arial, sans-serif" font-size="9">
+    Certificate ID: META-REACT-2024-XYZ
+  </text>
+
+  <!-- Meta logo placeholder -->
+  <circle cx="350" cy="250" r="20" fill="#1877f2"/>
+  <text x="350" y="257" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="16" font-weight="bold">f</text>
+</svg>
